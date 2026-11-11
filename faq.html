@@ -56,7 +56,7 @@
       <div class="tight">
         <span class="section-kicker">Naggy's brain</span>
         <h2 class="section-title">You have four options<br>to power Naggy.</h2>
-        <p class="section-lede">Every option runs the same Naggy. They differ in <em>where the thinking happens</em>, <em>who pays for it</em>, and <em>how private the conversation stays</em>. Most people pick Cloud and never look back. Pick whichever fits.</p>
+        <p class="section-lede">Every option runs the same Naggy. They differ in <em>where the thinking happens</em>, <em>who pays for it</em>, and <em>how private the conversation stays</em>. Pick whichever fits your setup.</p>
       </div>
 
       <div class="brain-grid">
@@ -69,9 +69,9 @@
           </div>
           <div class="brain-role">No key needed</div>
           <h3 class="brain-name">Naggler Cloud</h3>
-          <p class="brain-lede">Naggy's AI is off on a new install. Choose Naggler Cloud in Settings &rarr; AI and it works with no key or account. We cover the compute, served through OpenRouter with Zero Data Retention routing and a bounded model fallback chain.</p>
+          <p class="brain-lede">Naggy's AI is off on a new install. During the beta, choose Naggler Cloud in Settings &rarr; AI and it works without a provider key or Naggler sign-in. Requests are served through OpenRouter with Zero Data Retention routing and a bounded model fallback chain.</p>
           <ul class="brain-facts">
-            <li><strong>Setup:</strong> Choose it in Settings &rarr; AI and accept the data-path disclosure. No key or account.</li>
+            <li><strong>Setup:</strong> During the beta, choose it in Settings &rarr; AI and accept the data-path disclosure. No provider API key needed.</li>
             <li><strong>Cost to you:</strong> Free during beta.</li>
             <li><strong>Where thinking happens:</strong> Our Cloudflare relay routes every supported app version through OpenRouter and requires a Zero Data Retention endpoint.</li>
             <li><strong>Powered by:</strong> Models developed by U.S. companies—OpenAI, Anthropic, xAI, and Google—routed through <a href="https://openrouter.ai" rel="noopener" target="_blank">OpenRouter</a> with Zero Data Retention endpoint requirements. Model origin does not guarantee U.S. processing.</li>
@@ -89,7 +89,7 @@
           <ul class="brain-facts">
             <li><strong>Setup:</strong> Paste a key in Settings → AI Setup.</li>
             <li><strong>Cost to you:</strong> Whatever the provider charges — typically pennies per day of active use.</li>
-            <li><strong>Where thinking happens:</strong> The provider's servers. We never see it.</li>
+            <li><strong>Where thinking happens:</strong> Requests go directly to your selected provider.</li>
             <li><strong>Compatible with:</strong> Anthropic / OpenAI / OpenRouter keys today.</li>
           </ul>
         </article>
@@ -104,9 +104,9 @@
           <p class="brain-lede">Naggler sends each AI request to the Ollama server URL you configure. It stays on this device only when that server runs on this device — ideal when you want to run your own model locally.</p>
           <ul class="brain-facts">
             <li><strong>Setup:</strong> Click "Download Ollama" in Settings to open Ollama's official download page, finish its installer, then choose a local model in Naggler.</li>
-            <li><strong>Cost to you:</strong> Zero. You're using your own CPU/GPU.</li>
+            <li><strong>Cost to you:</strong> No Naggler subscription charge for this mode; your hardware or hosting costs still apply.</li>
             <li><strong>Where thinking happens:</strong> At your configured Ollama server; it can run fully offline when that server and model are on this device.</li>
-            <li><strong>Trade-off:</strong> Slightly slower and a bit less sharp than Cloud on older laptops.</li>
+            <li><strong>Trade-off:</strong> Performance depends on the model and hardware you choose.</li>
           </ul>
         </article>
 
@@ -130,14 +130,14 @@
         <details class="faq-item">
           <summary>Do I need an account?</summary>
           <div class="faq-answer">
-            <p>No account, ever. During the beta you do hand over an email once — that's how Naggy sends you the install links and how we reach testers for important build or security updates — but there's nothing to log into, no password, no profile. Launch the app and you're running. Your task ledger is stored locally on your machine.</p>
+            <p>The core app currently needs no Naggler account or sign-in. During the beta, you provide an email to receive the install links and important build or security updates; there is no password or profile to manage. Your task ledger is stored locally on your machine.</p>
           </div>
         </details>
 
         <details class="faq-item">
           <summary>What does Naggler cost?</summary>
           <div class="faq-answer">
-            <p>Naggler itself is free during beta. If you use <strong>Naggler Cloud</strong>, we cover the compute — you pay nothing. If you <strong>Bring Your Own Key</strong>, you pay your model provider directly (usually pennies per day). If you run <strong>Ollama locally</strong>, it's free — you're using your own hardware. If you point Naggy at the <strong>Claude Code CLI</strong> on your computer, you pay us nothing and the usage lands on whatever Claude account that CLI is signed in to.</p>
+            <p>The core app and <strong>Bring Your Own Key</strong> are currently available without a Naggler subscription. Your model provider may charge for BYOK usage. <strong>Naggler Cloud</strong> is included during the current beta, which may change when the beta ends. <strong>Ollama locally</strong> uses your own hardware. If you point Naggy at the <strong>Claude Code CLI</strong> on your computer, Naggler charges nothing for that mode and usage lands on the account the CLI is signed in to.</p>
           </div>
         </details>
 
